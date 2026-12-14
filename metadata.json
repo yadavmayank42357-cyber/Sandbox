@@ -1,0 +1,6 @@
+{
+  "name": "Metro Valley 3D",
+  "description": "An open-world 3D city and valley driving game featuring skyscrapers, streetlights, live traffic, a freight container and car-carrier train, winding river bridges, and alpine mountains.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
